@@ -1,11 +1,13 @@
 {
     "branch": "Strategic CTI",
     "vertical_sector": "finance",
-    "last_updated": "2026-11-30T07:20:36.656530Z",
-    "feed_count": 0,
+    "last_updated": "2026-11-30T20:59:55.986268Z",
+    "feed_count": 1,
     "intel_records": [
         {
-            "status": "Baseline protection active. No vertical anomalies isolated over past 24hr loop."
+            "executive_alert": "Active exploitation campaign tracking against finance deployments utilizing HTTP File Server (HFS).",
+            "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",
+            "governance_priority": "Critical patch deployment cycle acceleration needed."
         }
     ]
 }

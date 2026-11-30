@@ -1,11 +1,13 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "finance",
-    "last_updated": "2026-11-30T07:20:36.656370Z",
-    "feed_count": 0,
+    "last_updated": "2026-11-30T20:59:55.986200Z",
+    "feed_count": 1,
     "intel_records": [
         {
-            "status": "Baseline protection active. No vertical anomalies isolated over past 24hr loop."
+            "threat_actor_activity": "In-the-wild exploitation targeted at HTTP File Server (HFS)",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Rejetto frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
 }
