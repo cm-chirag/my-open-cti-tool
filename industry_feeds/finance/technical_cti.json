@@ -2,7 +2,7 @@
     "branch": "Technical CTI",
     "sector": "finance",
     "description": "Machine-readable network reputation blocklist for active finance firewall objects.",
-    "last_updated": "2026-11-30T20:59:55.830364Z",
+    "last_updated": "2026-12-01T15:15:33.364602Z",
     "indicators": [
         {
             "type": "ipv4-addr",
@@ -22,15 +22,7 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "101.36.114.181"
-        },
-        {
-            "type": "ipv4-addr",
             "value": "101.47.134.75"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "101.47.152.216"
         },
         {
             "type": "ipv4-addr",
@@ -62,11 +54,19 @@
         },
         {
             "type": "ipv4-addr",
+            "value": "102.220.161.174"
+        },
+        {
+            "type": "ipv4-addr",
             "value": "102.220.161.85"
         },
         {
             "type": "ipv4-addr",
             "value": "102.220.45.186"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "102.88.137.213"
         },
         {
             "type": "ipv4-addr",
@@ -90,11 +90,23 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "103.160.5.123"
+            "value": "103.161.16.196"
         },
         {
             "type": "ipv4-addr",
-            "value": "103.161.16.196"
+            "value": "103.170.22.248"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.170.22.249"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.170.22.250"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.189.234.27"
         },
         {
             "type": "ipv4-addr",
@@ -123,6 +135,18 @@
         {
             "type": "ipv4-addr",
             "value": "103.42.57.15"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.61.44.43"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.70.40.36"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.90.155.32"
         },
         {
             "type": "ipv4-addr",
@@ -158,10 +182,6 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "107.170.19.20"
-        },
-        {
-            "type": "ipv4-addr",
             "value": "108.46.229.102"
         },
         {
@@ -178,31 +198,11 @@
         },
         {
             "type": "ipv4-addr",
+            "value": "109.205.211.34"
+        },
+        {
+            "type": "ipv4-addr",
             "value": "111.119.44.29"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "112.161.27.117"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "112.17.140.107"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "112.54.142.215"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "113.142.60.99"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "113.200.238.158"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "113.98.254.50"
         }
     ]
 }
