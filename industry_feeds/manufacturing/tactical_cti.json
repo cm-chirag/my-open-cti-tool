@@ -1,8 +1,8 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-03T17:57:26.984562Z",
-    "feed_count": 33,
+    "last_updated": "2026-12-04T10:09:16.595477Z",
+    "feed_count": 32,
     "intel_records": [
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at TYPO3 CMS",
@@ -162,11 +162,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at SiteGuard Server Edition",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking EG Secure Solutions frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Media Server",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Plex frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
