@@ -1,12 +1,17 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-10T19:23:00.599925Z",
-    "feed_count": 28,
+    "last_updated": "2026-12-11T10:01:32.953586Z",
+    "feed_count": 29,
     "intel_records": [
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at TeamCity",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking JetBrains frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Windows",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Microsoft frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         },
         {

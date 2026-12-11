@@ -1,11 +1,16 @@
 {
     "branch": "Strategic CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-10T19:23:00.600115Z",
-    "feed_count": 28,
+    "last_updated": "2026-12-11T10:01:32.953869Z",
+    "feed_count": 29,
     "intel_records": [
         {
             "executive_alert": "Active exploitation campaign tracking against manufacturing deployments utilizing TeamCity.",
+            "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",
+            "governance_priority": "Critical patch deployment cycle acceleration needed."
+        },
+        {
+            "executive_alert": "Active exploitation campaign tracking against manufacturing deployments utilizing Windows.",
             "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",
             "governance_priority": "Critical patch deployment cycle acceleration needed."
         },

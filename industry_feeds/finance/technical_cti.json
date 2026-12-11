@@ -2,7 +2,7 @@
     "branch": "Technical CTI",
     "sector": "finance",
     "description": "Machine-readable network reputation blocklist for active finance firewall objects.",
-    "last_updated": "2026-12-10T19:23:00.403599Z",
+    "last_updated": "2026-12-11T10:01:32.822698Z",
     "indicators": [
         {
             "type": "ipv4-addr",
@@ -110,10 +110,6 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "102.220.161.173"
-        },
-        {
-            "type": "ipv4-addr",
             "value": "102.220.161.174"
         },
         {
@@ -203,6 +199,10 @@
         {
             "type": "ipv4-addr",
             "value": "103.144.106.72"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.144.246.94"
         }
     ]
 }
