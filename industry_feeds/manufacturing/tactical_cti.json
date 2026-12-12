@@ -1,9 +1,14 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-11T10:01:32.953586Z",
+    "last_updated": "2026-12-12T05:33:08.538580Z",
     "feed_count": 29,
     "intel_records": [
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Vite",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Vite frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at TeamCity",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking JetBrains frameworks.",
@@ -142,11 +147,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at Chromium",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Google frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Connect Secure",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Ivanti frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
