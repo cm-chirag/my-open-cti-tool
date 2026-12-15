@@ -2,12 +2,8 @@
     "branch": "Technical CTI",
     "sector": "finance",
     "description": "Machine-readable network reputation blocklist for active finance firewall objects.",
-    "last_updated": "2026-12-14T06:13:06.702251Z",
+    "last_updated": "2026-12-15T04:44:04.201429Z",
     "indicators": [
-        {
-            "type": "ipv4-addr",
-            "value": "101.32.116.104"
-        },
         {
             "type": "ipv4-addr",
             "value": "101.32.126.162"
@@ -19,10 +15,6 @@
         {
             "type": "ipv4-addr",
             "value": "101.32.241.122"
-        },
-        {
-            "type": "ipv4-addr",
-            "value": "101.33.68.140"
         },
         {
             "type": "ipv4-addr",
@@ -46,11 +38,11 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "101.46.67.26"
+            "value": "101.36.127.11"
         },
         {
             "type": "ipv4-addr",
-            "value": "101.47.134.75"
+            "value": "101.46.67.26"
         },
         {
             "type": "ipv4-addr",
@@ -74,10 +66,6 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "101.59.102.62"
-        },
-        {
-            "type": "ipv4-addr",
             "value": "101.79.167.183"
         },
         {
@@ -87,6 +75,10 @@
         {
             "type": "ipv4-addr",
             "value": "101.96.193.145"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "101.96.193.183"
         },
         {
             "type": "ipv4-addr",
@@ -158,10 +150,6 @@
         },
         {
             "type": "ipv4-addr",
-            "value": "103.130.90.169"
-        },
-        {
-            "type": "ipv4-addr",
             "value": "103.131.61.136"
         },
         {
@@ -203,6 +191,18 @@
         {
             "type": "ipv4-addr",
             "value": "103.144.246.94"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.146.159.173"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.147.159.91"
+        },
+        {
+            "type": "ipv4-addr",
+            "value": "103.154.241.42"
         }
     ]
 }
