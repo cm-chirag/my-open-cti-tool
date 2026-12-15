@@ -1,11 +1,6 @@
 {
-    "last_updated": "2026-12-14T16:36:20.771202Z",
+    "last_updated": "2026-12-15T13:34:50.284259Z",
     "malicious_ips": [
-        {
-            "ip_address": "101.32.116.104",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
         {
             "ip_address": "101.32.126.162",
             "threat_type": "Compromised Host / Botnet",
@@ -18,11 +13,6 @@
         },
         {
             "ip_address": "101.32.241.122",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
-            "ip_address": "101.33.68.140",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
@@ -52,12 +42,12 @@
             "confidence": "High"
         },
         {
-            "ip_address": "101.46.67.26",
+            "ip_address": "101.36.127.11",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
         {
-            "ip_address": "101.47.134.75",
+            "ip_address": "101.46.67.26",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
@@ -87,11 +77,6 @@
             "confidence": "High"
         },
         {
-            "ip_address": "101.59.102.62",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
             "ip_address": "101.79.167.183",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
@@ -103,6 +88,11 @@
         },
         {
             "ip_address": "101.96.193.145",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "101.96.193.183",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
@@ -192,11 +182,6 @@
             "confidence": "High"
         },
         {
-            "ip_address": "103.130.90.169",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
             "ip_address": "103.131.61.136",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
@@ -248,6 +233,21 @@
         },
         {
             "ip_address": "103.144.246.94",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.146.159.173",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.147.159.91",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.154.241.42",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         }
