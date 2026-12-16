@@ -1,9 +1,15 @@
 {
     "branch": "Operational CTI",
     "vertical_sector": "finance",
-    "last_updated": "2026-12-16T15:11:49.865247Z",
-    "feed_count": 2,
+    "last_updated": "2026-12-16T22:57:42.307619Z",
+    "feed_count": 3,
     "intel_records": [
+        {
+            "indicator_id": "CVE-2026-120017",
+            "vulnerable_asset": "SAP NetWeaver AS ABAP and ABAP Platform",
+            "mitigation_directive": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA\u2019s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA\u2019s \u201cForensics Triage Requirements\u201d (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
+            "remediation_timeline_deadline": "2026-12-19"
+        },
         {
             "indicator_id": "CVE-2026-0342",
             "vulnerable_asset": "Palo Alto Networks PAN-OS",

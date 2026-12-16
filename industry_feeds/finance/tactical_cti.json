@@ -1,9 +1,14 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "finance",
-    "last_updated": "2026-12-16T15:11:49.865494Z",
-    "feed_count": 2,
+    "last_updated": "2026-12-16T22:57:42.307869Z",
+    "feed_count": 3,
     "intel_records": [
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at NetWeaver AS ABAP and ABAP Platform",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking SAP frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at PAN-OS",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Palo Alto Networks frameworks.",
