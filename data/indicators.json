@@ -1,5 +1,5 @@
 {
-    "last_updated": "2026-12-16T18:31:43.942700Z",
+    "last_updated": "2026-12-17T01:12:49.648484Z",
     "malicious_ips": [
         {
             "ip_address": "101.32.240.31",
@@ -127,22 +127,7 @@
             "confidence": "High"
         },
         {
-            "ip_address": "102.220.161.171",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
             "ip_address": "102.220.161.174",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
-            "ip_address": "102.220.161.85",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
-            "ip_address": "102.220.45.186",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
@@ -207,11 +192,6 @@
             "confidence": "High"
         },
         {
-            "ip_address": "103.143.239.193",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
             "ip_address": "103.143.239.201",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
@@ -248,6 +228,26 @@
         },
         {
             "ip_address": "103.147.159.91",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.154.241.42",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.154.62.14",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.154.77.48",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "103.155.47.50",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         }
