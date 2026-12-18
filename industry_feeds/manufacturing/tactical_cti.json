@@ -1,8 +1,8 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-17T20:24:11.468135Z",
-    "feed_count": 35,
+    "last_updated": "2026-12-18T04:44:37.235239Z",
+    "feed_count": 34,
     "intel_records": [
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at Email Security Gateway (ESG)",
@@ -172,11 +172,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at AntiCsrf",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Idunno frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Core",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Drupal frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
