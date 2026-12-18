@@ -2,7 +2,7 @@
     "branch": "Technical CTI",
     "sector": "manufacturing",
     "description": "Machine-readable network reputation blocklist for active manufacturing firewall objects.",
-    "last_updated": "2026-12-18T14:48:24.046415Z",
+    "last_updated": "2026-12-18T20:24:28.406848Z",
     "indicators": [
         {
             "type": "ipv4-addr",
