@@ -1,8 +1,13 @@
 {
-    "last_updated": "2026-12-22T18:31:02.382591Z",
+    "last_updated": "2026-12-23T00:03:19.409338Z",
     "malicious_ips": [
         {
             "ip_address": "101.32.189.19",
+            "threat_type": "Compromised Host / Botnet",
+            "confidence": "High"
+        },
+        {
+            "ip_address": "101.32.216.220",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
@@ -23,11 +28,6 @@
         },
         {
             "ip_address": "101.35.218.172",
-            "threat_type": "Compromised Host / Botnet",
-            "confidence": "High"
-        },
-        {
-            "ip_address": "101.36.114.181",
             "threat_type": "Compromised Host / Botnet",
             "confidence": "High"
         },
