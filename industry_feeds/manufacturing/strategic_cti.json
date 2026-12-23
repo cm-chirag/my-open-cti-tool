@@ -1,9 +1,14 @@
 {
     "branch": "Strategic CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-22T18:58:50.733823Z",
-    "feed_count": 38,
+    "last_updated": "2026-12-23T00:14:33.904802Z",
+    "feed_count": 39,
     "intel_records": [
+        {
+            "executive_alert": "Active exploitation campaign tracking against manufacturing deployments utilizing ServiceNow AI Platform.",
+            "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",
+            "governance_priority": "Critical patch deployment cycle acceleration needed."
+        },
         {
             "executive_alert": "Active exploitation campaign tracking against manufacturing deployments utilizing MiCollab.",
             "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",

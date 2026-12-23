@@ -1,9 +1,14 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-22T18:58:50.733660Z",
-    "feed_count": 38,
+    "last_updated": "2026-12-23T00:14:33.904583Z",
+    "feed_count": 39,
     "intel_records": [
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at ServiceNow AI Platform",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking ServiceNow frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at MiCollab",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Mitel frameworks.",
