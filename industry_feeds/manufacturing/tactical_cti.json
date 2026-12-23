@@ -1,9 +1,24 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-23T11:16:22.043678Z",
+    "last_updated": "2026-12-23T18:51:01.358863Z",
     "feed_count": 39,
     "intel_records": [
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at CatDV",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Quantum frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Movable Type",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Six Apart frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Movable Type",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Six Apart frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at ServiceNow AI Platform",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking ServiceNow frameworks.",
@@ -182,21 +197,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at GeoServer",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking OSGeo frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at GeoServer",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking OSGeo frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Core",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Drupal frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Juniper Session Smart Conductor and Session Smart Router",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Hewlett Packard Enterprise (HPE) frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
