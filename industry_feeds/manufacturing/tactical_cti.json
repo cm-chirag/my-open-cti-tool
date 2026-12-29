@@ -1,9 +1,24 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-28T18:46:44.782574Z",
+    "last_updated": "2026-12-29T02:50:58.744824Z",
     "feed_count": 39,
     "intel_records": [
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at SMA1000 Appliances",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking SonicWall frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Movable Type",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Six Apart frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Rocket Terminal Emulator",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Rocket Software frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at CatDV",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Quantum frameworks.",
@@ -182,21 +197,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at Azure API Management (APIM)",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Microsoft frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at TYPO3 CMS",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking TYPO3 frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at HTTP File Server (HFS)",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Rejetto frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at GeoServer",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking OSGeo frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
