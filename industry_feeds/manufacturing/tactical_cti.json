@@ -1,9 +1,29 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-30T15:54:13.316026Z",
-    "feed_count": 41,
+    "last_updated": "2026-12-30T21:54:50.314824Z",
+    "feed_count": 42,
     "intel_records": [
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Trellix HX Console",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Trellix frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Trellix HX Console",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Trellix frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at Trellix HX Console",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Trellix frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
+        {
+            "threat_actor_activity": "In-the-wild exploitation targeted at PaperCut NG/MF",
+            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking PaperCut frameworks.",
+            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
+        },
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at Nu.Validator",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Validator frameworks.",
@@ -192,21 +212,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at TeamCity",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking JetBrains frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Windows",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Microsoft frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at Kernel",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Linux frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at BIG-IP APM",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking F5 frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]

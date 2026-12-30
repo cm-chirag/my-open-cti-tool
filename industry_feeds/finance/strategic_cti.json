@@ -1,16 +1,11 @@
 {
     "branch": "Strategic CTI",
     "vertical_sector": "finance",
-    "last_updated": "2026-12-30T15:54:13.314159Z",
-    "feed_count": 2,
+    "last_updated": "2026-12-30T21:54:50.314166Z",
+    "feed_count": 1,
     "intel_records": [
         {
             "executive_alert": "Active exploitation campaign tracking against finance deployments utilizing NetWeaver AS ABAP and ABAP Platform.",
-            "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",
-            "governance_priority": "Critical patch deployment cycle acceleration needed."
-        },
-        {
-            "executive_alert": "Active exploitation campaign tracking against finance deployments utilizing PAN-OS.",
             "operational_impact": "Potential system takeover, ransomware exposure risk, or sensitive data loss profile.",
             "governance_priority": "Critical patch deployment cycle acceleration needed."
         }
