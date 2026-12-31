@@ -2,7 +2,7 @@
     "branch": "Technical CTI",
     "sector": "healthcare",
     "description": "Machine-readable network reputation blocklist for active healthcare firewall objects.",
-    "last_updated": "2026-12-31T05:43:25.884185Z",
+    "last_updated": "2026-12-31T16:08:50.068349Z",
     "indicators": [
         {
             "type": "ipv4-addr",
