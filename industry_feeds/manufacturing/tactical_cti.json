@@ -1,8 +1,8 @@
 {
     "branch": "Tactical CTI",
     "vertical_sector": "manufacturing",
-    "last_updated": "2026-12-31T16:08:50.262917Z",
-    "feed_count": 42,
+    "last_updated": "2027-01-01T01:17:15.053761Z",
+    "feed_count": 41,
     "intel_records": [
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at Trellix HX Console",
@@ -207,11 +207,6 @@
         {
             "threat_actor_activity": "In-the-wild exploitation targeted at Vite",
             "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking Vite frameworks.",
-            "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
-        },
-        {
-            "threat_actor_activity": "In-the-wild exploitation targeted at TeamCity",
-            "detection_logic_focus": "Verify process runtime traces for anomalous payloads invoking JetBrains frameworks.",
             "attack_vector_classification": "Initial Access / Privilege Escalation Execution"
         }
     ]
